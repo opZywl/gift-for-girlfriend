@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 17 17" width="272" height="272" role="img" aria-label="Pixel heart wrapped like a gift: the bow opens, the heart beats and the ribbon comes back">
+<title>Gift for Girlfriend</title>
+<style>.h,.b,.t{animation:7s infinite}.h{animation-name:h;transform-origin:8.5px 11px}.b{animation-name:b;animation-timing-function:steps(1)}.t{animation-name:t;animation-timing-function:steps(1)}
+@keyframes h{0%,49%,55%,61%,67%,100%{transform:none}52%,64%{transform:scale(1.1)}}
+@keyframes b{0%,37%,86%,to{transform:none;opacity:1}40%,83%{transform:translateY(-1px);opacity:1}43%,80%{transform:translateY(-1px);opacity:0}}
+@keyframes t{0%,40%,83%,to{opacity:1}43%,80%{opacity:0}}
+@media(prefers-reduced-motion:reduce){.h,.b,.t{animation:none}}</style>
+<g class="h"><path d="M4 5h3v1h-3zM10 5h3v1h-3zM3 6h5v1h-5zM9 6h5v1h-5zM2 7h13v1h-13zM2 8h13v1h-13zM2 9h13v1h-13zM3 10h11v1h-11zM4 11h9v1h-9zM5 12h7v1h-7zM6 13h5v1h-5zM7 14h3v1h-3zM8 15h1v1h-1z"/><path fill="#bf1e2e" d="M4 6h3v1h-3zM10 6h3v1h-3zM3 7h5v1h-5zM9 7h5v1h-5zM3 8h11v1h-11zM3 9h11v1h-11zM4 10h9v1h-9zM5 11h7v1h-7zM6 12h5v1h-5zM7 13h3v1h-3zM8 14h1v1h-1z"/><path fill="#fff" d="M4 7h2v1h-2zM4 8h1v1h-1z"/></g>
+<g class="t"><path fill="#ffc71f" d="M8 6h1v1h-1zM8 7h1v1h-1zM8 8h1v1h-1zM3 9h11v1h-11zM8 10h1v1h-1zM8 11h1v1h-1zM8 12h1v1h-1zM8 13h1v1h-1zM8 14h1v1h-1z"/><path fill="#d98a00" d="M8 9h1v1h-1z"/></g>
+<g class="b"><path d="M5 1h2v1h-2zM10 1h2v1h-2zM4 2h4v1h-4zM9 2h4v1h-4zM4 3h9v1h-9zM5 4h7v1h-7zM7 5h3v1h-3z"/><path fill="#ffc71f" d="M5 2h2v1h-2zM10 2h2v1h-2zM5 3h2v1h-2zM8 3h1v1h-1zM10 3h2v1h-2zM7 4h3v1h-3zM8 5h1v1h-1z"/><path fill="#d98a00" d="M8 3h1v1h-1zM8 4h1v1h-1z"/></g>
+</svg>
