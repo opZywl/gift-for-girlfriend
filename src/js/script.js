@@ -23,7 +23,8 @@ document.addEventListener('DOMContentLoaded', () => {
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const data = await res.json();
       const short = lang.split('-')[0];
-      const langData = data[lang] || data[short] || data['pt-br'] || {};
+      const match = Object.keys(data).find((key) => key.split('-')[0] === short);
+      const langData = data[lang] || data[match] || data['pt-br'] || {};
       translationsCache = { ...langData, globals: data.globals || {} };
       return translationsCache;
     } catch {

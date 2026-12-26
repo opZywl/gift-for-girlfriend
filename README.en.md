@@ -132,7 +132,7 @@ All you need is a GitHub account. There is nothing to install. Use a computer if
 | Sky color | `background`, in [`style.css`](src/css/style.css) and [`presente.css`](src/css/presente.css) |
 
 ### Languages
-The page follows the browser's language: Portuguese (`pt-br`), English (`en-us`), Chinese (`zh-cn`), Russian (`ru-ru`) and German (`de-de`). The code has to match exactly: a browser set to British English (`en-gb`), for example, shows Portuguese. To add a language, copy the whole `en-us` block in `translations.json`, including the comma at the end, paste it right below and change the code, in lowercase, such as `es-es`.
+The page follows the browser's language: Portuguese (`pt-br`), English (`en-us`), Chinese (`zh-cn`), Russian (`ru-ru`) and German (`de-de`). A variant such as British English (`en-gb`) gets the closest one. If there is none, the page stays in Portuguese. To add a language, copy the whole `en-us` block in `translations.json`, including the comma at the end, paste it right below and change the code, in lowercase, such as `es-es`.
 
 ## How it works
 ```mermaid

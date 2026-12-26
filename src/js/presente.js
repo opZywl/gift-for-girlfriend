@@ -9,11 +9,17 @@ document.addEventListener('DOMContentLoaded', () => {
     return navigator.language.toLowerCase();
   }
 
+  function pickLanguage(translations, lang) {
+    const short = lang.split("-")[0];
+    const match = Object.keys(translations).find((key) => key.split("-")[0] === short);
+    return translations[lang] || translations[match] || translations["pt-br"];
+  }
+
   async function loadTranslations(lang) {
     try {
       const response = await fetch('resources/language/translations.json');
       const translations = await response.json();
-      const langTranslations = translations[lang] || translations["pt-br"];
+      const langTranslations = pickLanguage(translations, lang);
       const globals = translations["globals"];
       return { ...langTranslations, globals };
     } catch (error) {
@@ -26,7 +32,7 @@ document.addEventListener('DOMContentLoaded', () => {
     try {
       const response = await fetch('resources/language/translations.json');
       const translations = await response.json();
-      const langTranslations = translations[lang] || translations["pt-br"];
+      const langTranslations = pickLanguage(translations, lang);
       console.error(langTranslations.errors.loadTranslations);
       return langTranslations;
     } catch (error) {

@@ -65,7 +65,7 @@ Torna vocês irresistíveis a qualquer pessoa 🥵🥵
 
 ![Dois personagens do Stardew Valley lado a lado: um segura uma galinha e o outro, um papagaio](https://steamuserimages-a.akamaihd.net/ugc/2484381748304445548/F544E7140033409C6ECDF2EE05C90911FBF4B1A1/)
 
-Se ela (ou ele) recusar, sempre podem partir pra chantagem, ameaça e agressão. Sei lá, sejam criativos :) 🤬🤜
+Se ela (ou ele) recusar, não é não. Chore no chuveiro e volte pro passo 1. Sei lá, sejam criativos :) 😭🚿
 
 Se tudo der certo, ótimo! Vocês têm um encontro agora. Vamos preparar vocês. 🤯🤯
 
@@ -133,7 +133,7 @@ Precisa só de uma conta no GitHub. Não há nada para instalar. Prefira o compu
 | Cor do céu | `background`, em [`style.css`](src/css/style.css) e [`presente.css`](src/css/presente.css) |
 
 ### Idiomas
-A página segue o idioma do navegador: português (`pt-br`), inglês (`en-us`), chinês (`zh-cn`), russo (`ru-ru`) e alemão (`de-de`). O código precisa ser exatamente um desses: um navegador em inglês britânico (`en-gb`), por exemplo, mostra o português. Para incluir outro idioma, copie o bloco `pt-br` inteiro do `translations.json`, com a vírgula do fim, cole logo abaixo dele e troque o código, em minúsculas, como `es-es`.
+A página segue o idioma do navegador: português (`pt-br`), inglês (`en-us`), chinês (`zh-cn`), russo (`ru-ru`) e alemão (`de-de`). Quem usa uma variação, como o inglês britânico (`en-gb`), vê o idioma mais próximo. Se não houver nenhum, a página fica em português. Para incluir outro idioma, copie o bloco `pt-br` inteiro do `translations.json`, com a vírgula do fim, cole logo abaixo dele e troque o código, em minúsculas, como `es-es`.
 
 ## Como funciona
 ```mermaid
